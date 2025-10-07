@@ -626,6 +626,30 @@ firmware_import_workflow(
     recovery = 'true',
 )
 
+# Intel BE200 Wireless MAC
+firmware_import_workflow(
+    name = 'iwlwifi-gl-c0-fm-c0-97',
+    license_kind = 'BSD-Binary-Only',
+    license_files = [
+        'LICENCE.iwlwifi_firmware',
+    ],
+    fw_files = [
+        'iwlwifi-gl-c0-fm-c0-97.ucode',
+    ],
+)
+
+# Intel BE200 Wireless MAC (PNVM file)
+firmware_import_workflow(
+    name = 'iwlwifi-gl-c0-fm-c0-pnvm',
+    license_kind = 'BSD-Binary-Only',
+    license_files = [
+        'LICENCE.iwlwifi_firmware',
+    ],
+    fw_files = [
+        'iwlwifi-gl-c0-fm-c0.pnvm',
+    ],
+)
+
 # Intel AX201 Wireless MAC (API Revision 0x77)
 firmware_import_workflow(
     name = 'iwlwifi-QuZ-a0-hr-b0-77',
@@ -718,6 +742,19 @@ firmware_import_workflow(
     ],
 )
 
+# MediaTek MT7925 Wireless MACs
+firmware_import_workflow(
+    name = 'mt7925',
+    license_kind = 'legacy_by_exception_only',
+    license_files = [
+        'LICENCE.mediatek',
+    ],
+    fw_files = [
+        'mediatek/mt7925/WIFI_MT7925_PATCH_MCU_1_1_hdr.bin',
+        'mediatek/mt7925/WIFI_RAM_CODE_MT7925_1_1.bin',
+    ],
+)
+
 # Realtek r8152 (and related) USB Ethernet adapters
 firmware_import_workflow(
     name = 'r8152',
@@ -759,4 +796,18 @@ firmware_import_workflow(
         'rtw88/rtw8822c_fw.bin',
         'rtw88/rtw8822c_wow_fw.bin',
     ],
+)
+
+# Intel Xe GPU firmware for PTL-based platforms
+firmware_import_workflow(
+    name = 'xe_ptl',
+    license_kind = 'BSD-Binary-Only',
+    license_files = [
+        'LICENSE.xe',
+    ],
+    fw_files = [
+        'xe/ptl_guc_70.bin',
+        'xe/ptl_huc.bin',
+    ],
+    recovery = 'true',
 )
