@@ -528,6 +528,20 @@ firmware_import_workflow(
     ],
 )
 
+# Intel BE213 Bluetooth chip
+firmware_import_workflow(
+    name = 'btpci-ibt_be213',
+    license_kind = 'BSD-Binary-Only',
+    license_files = [
+        'LICENCE.ibt_firmware',
+    ],
+    fw_files = [
+        'intel/ibt-1190-01a1-iml.sfi',
+        'intel/ibt-1190-01a1-pci.ddc',
+        'intel/ibt-1190-01a1-pci.sfi',
+    ],
+)
+
 # Realtek RTL8822C Bluetooth chipset
 firmware_import_workflow(
     name = 'btusb-r8822cu',
