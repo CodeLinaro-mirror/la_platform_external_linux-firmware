@@ -514,6 +514,34 @@ firmware_import_workflow(
     ],
 )
 
+# Intel BE211 Bluetooth chip
+firmware_import_workflow(
+    name = 'btpci-ibt_be211',
+    license_kind = 'BSD-Binary-Only',
+    license_files = [
+        'LICENCE.ibt_firmware',
+    ],
+    fw_files = [
+        'intel/ibt-00a0-01a1-iml.sfi',
+        'intel/ibt-00a0-01a1-pci.ddc',
+        'intel/ibt-00a0-01a1-pci.sfi',
+    ],
+)
+
+# Intel BE213 Bluetooth chip
+firmware_import_workflow(
+    name = 'btpci-ibt_be213',
+    license_kind = 'BSD-Binary-Only',
+    license_files = [
+        'LICENCE.ibt_firmware',
+    ],
+    fw_files = [
+        'intel/ibt-1190-01a1-iml.sfi',
+        'intel/ibt-1190-01a1-pci.ddc',
+        'intel/ibt-1190-01a1-pci.sfi',
+    ],
+)
+
 # Realtek RTL8822C Bluetooth chipset
 firmware_import_workflow(
     name = 'btusb-r8822cu',
@@ -622,19 +650,46 @@ firmware_import_workflow(
     fw_files = [
         'i915/xe2lpd_dmc.bin',
         'i915/xe3lpd_dmc.bin',
+        'i915/xe3lpd_3002_dmc.bin',
     ],
     recovery = 'true',
 )
 
-# Intel BE200 Wireless MAC
+# Intel IPU6 FW for ADL-N
 firmware_import_workflow(
-    name = 'iwlwifi-gl-c0-fm-c0-97',
+    name = "ipu6_adln",
+    license_kind = "BSD-Binary-Only",
+    license_files = [
+        "LICENSE.ivsc",
+    ],
+    fw_files = [
+        "intel/ipu/ipu6epadln_fw.bin",
+    ],
+)
+
+# Intel BE200 Wireless MAC (API version 0x101)
+firmware_import_workflow(
+    name = 'iwlwifi-gl-c0-fm-c0-101',
     license_kind = 'BSD-Binary-Only',
     license_files = [
         'LICENCE.iwlwifi_firmware',
     ],
     fw_files = [
-        'iwlwifi-gl-c0-fm-c0-97.ucode',
+        'intel/iwlwifi/iwlwifi-gl-c0-fm-c0-101.ucode',
+        'iwlwifi-gl-c0-fm-c0-101.ucode',
+    ],
+)
+
+# Intel BE200 Wireless MAC (API version 0xC101)
+firmware_import_workflow(
+    name = 'iwlwifi-gl-c0-fm-c0-c101',
+    license_kind = 'BSD-Binary-Only',
+    license_files = [
+        'LICENCE.iwlwifi_firmware',
+    ],
+    fw_files = [
+        'intel/iwlwifi/iwlwifi-gl-c0-fm-c0-c101.ucode',
+        'iwlwifi-gl-c0-fm-c0-c101.ucode',
     ],
 )
 
@@ -646,7 +701,21 @@ firmware_import_workflow(
         'LICENCE.iwlwifi_firmware',
     ],
     fw_files = [
+        'intel/iwlwifi/iwlwifi-gl-c0-fm-c0.pnvm',
         'iwlwifi-gl-c0-fm-c0.pnvm',
+    ],
+)
+
+# Intel BE211 Wireless MAC
+firmware_import_workflow(
+    name = 'iwlwifi-sc-a0-wh-b0-c102',
+    license_kind = 'BSD-Binary-Only',
+    license_files = [
+        'LICENCE.iwlwifi_firmware',
+    ],
+    fw_files = [
+        'intel/iwlwifi/iwlwifi-sc-a0-wh-b0-c102.ucode',
+        'iwlwifi-sc-a0-wh-b0-c102.ucode',
     ],
 )
 
@@ -658,6 +727,7 @@ firmware_import_workflow(
         'LICENCE.iwlwifi_firmware',
     ],
     fw_files = [
+        'intel/iwlwifi/iwlwifi-QuZ-a0-hr-b0-77.ucode',
         'iwlwifi-QuZ-a0-hr-b0-77.ucode',
     ]
 )
@@ -670,6 +740,7 @@ firmware_import_workflow(
         'LICENCE.iwlwifi_firmware',
     ],
     fw_files = [
+        'intel/iwlwifi/iwlwifi-so-a0-gf-a0-89.ucode',
         'iwlwifi-so-a0-gf-a0-89.ucode',
     ],
 )
@@ -682,6 +753,7 @@ firmware_import_workflow(
         'LICENCE.iwlwifi_firmware',
     ],
     fw_files = [
+        'intel/iwlwifi/iwlwifi-so-a0-gf-a0.pnvm',
         'iwlwifi-so-a0-gf-a0.pnvm',
     ],
 )
@@ -752,6 +824,18 @@ firmware_import_workflow(
     fw_files = [
         'mediatek/mt7925/WIFI_MT7925_PATCH_MCU_1_1_hdr.bin',
         'mediatek/mt7925/WIFI_RAM_CODE_MT7925_1_1.bin',
+    ],
+)
+
+# MediaTek MT7925 bluetooth chipset
+firmware_import_workflow(
+    name = 'mt7925-bt',
+    license_kind = 'legacy_by_exception_only',
+    license_files = [
+        'LICENCE.mediatek',
+    ],
+    fw_files = [
+        'mediatek/mt7925/BT_RAM_CODE_MT7925_1_1_hdr.bin',
     ],
 )
 
