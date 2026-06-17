@@ -369,7 +369,7 @@ def _firmware_import_transform(ctx):
         )
 
     for f in expected_license_files:
-        ctx.run(core.move(f, name + '/' + f))
+        ctx.run(core.move('LICENSES/' + f, name + '/' + f))
 
     for f in fw_files:
         if file_info_map[f]['kind'] == 'Link':
@@ -434,7 +434,7 @@ def firmware_import_workflow(name, license_kind, license_files,
         ),
 
         origin_files = glob(
-            include = license_files + fw_files + ['WHENCE'],
+            include = ['LICENSES/' + f for f in license_files] + fw_files + ['WHENCE'],
         ),
         destination_files = glob(
             include = [name + '/**'] + ['WHENCE'],
