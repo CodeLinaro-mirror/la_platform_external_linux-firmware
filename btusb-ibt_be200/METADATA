@@ -8,9 +8,9 @@ third_party {
     type: "Git"
     value: "https://gitlab.com/kernel-firmware/linux-firmware.git"
     primary_source: true
-    version: "479a01628094c94f7fc84d264de531d0758246fc"
+    version: "f2dbbb4cd3d24f776f207e8c97ce49ec1f18c4ae"
   }
-  version: "479a01628094c94f7fc84d264de531d0758246fc"
-  last_upgrade_date { year: 2026 month: 4 day: 25 }
+  version: "f2dbbb4cd3d24f776f207e8c97ce49ec1f18c4ae"
+  last_upgrade_date { year: 2026 month: 6 day: 17 }
   license_type: BY_EXCEPTION_ONLY
 }
