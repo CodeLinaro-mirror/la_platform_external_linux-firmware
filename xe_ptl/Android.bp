@@ -26,7 +26,7 @@ prebuilt_firmware {
     // In general linux-firmware gets pulled in by a product adding it
     // to PRODUCT_PACKAGES, so we don't need visibility to anything outside
     // of linux-firmware. We allow visibility between all the linux-firmware
-    // sub-packages so that one linux-firmare can use `required` for other
+    // sub-packages so that one linux-firmware can use `required` for other
     // linux-firmware.
     visibility: ["//external/linux-firmware:__subpackages__"],
     licenses: ["linux_firmware_xe_ptl_license"],
